@@ -1,0 +1,61 @@
+partial alphanumeric_keys
+xkb_symbols "guru" {
+      name[Group1]= "Punjabi (Gurmukhi)";
+
+      // Digits and punctuation marks AE01 until AE10 contain Gurmukhi numerals and normal punctuation marks.
+      key <TLDE> { [      U0A74, dead_grave, dead_tilde]   }; //Ek Onkar
+      key <AE01> { [      U0A67, exclam		]	};
+      key <AE02> { [      U0A68, at, U20B9		]	}; //rupee
+      key <AE03> { [      U0A69, numbersign,EuroSign	]	};
+      key <AE04> { [      U0A6A, dollar	]	};
+      key <AE05> { [      U0A6B, percent	]	};
+      key <AE06> { [      U0A6C, asciicircum]	};
+      key <AE07> { [      U0A6D, ampersand 		]	};
+      key <AE08> { [      U0A6e, asterisk		]	};
+      key <AE09> { [      U0A6F, parenleft	]	};
+      key <AE10> { [      U0A66, parenright ]	};
+      key <AE11> { [      minus, underscore		]	};
+      key <AE12> { [      equal, plus	]	};
+
+      // AD
+      key <AD01> { [   U0A1F, U0A20  ]	}; //q,Q -> tainka,ttha
+      key <AD02> { [   U0A09, U0A0A ]	}; //w,W -> ura+aunkar, ura+dulaunkar
+      key <AD03> { [   U0A47, U0A48, U0A0F]	}; //e,E -> lanvan, dulanvan, iri+lavan
+      key <AD04> { [   U0A30, U0A5C  ]	}; //r,R -> ra, rra
+      key <AD05> { [   U0A24, U0A25 ]	}; //t,T -> ta, tha
+      key <AD06> { [   U0A2F, U0A07,U0A08] };  // y,Y -> ya, iri+sihari, iri+bihari
+      key <AD07> { [   U0A41,   U0A42] };  // u,U -> aunkar, dulaunkar
+      key <AD08> { [   U0A3F,   U0A40  ] };  // i,I -> sihari, bihari
+      key <AD09> { [   U0A4B,   U0A4C, U0A13   ] };  // o,O -> hora, kanaura, ura+hora
+      key <AD10> { [   U0A2A,   U0A2B  ] };  // p,P -> pa, pha
+      key <AD11> { [   bracketleft,   braceleft   ] };
+      key <AD12> { [   bracketright, braceright   ] };
+
+      // AC
+      key <AC01> { [   U0A3E,	 U0A05, U0A06  ] };   // a,A -> kanna, aira, aira+kanna
+      key <AC02> { [   U0A38,    U0A36, U0A0F ] };  // s,S -> sa, sha (sa p.b.), iri+lanvan
+      key <AC03> { [   U0A26,    U0A27, U0A10   ] };  // d,D -> da, dha, aira + dulanvan
+      key <AC04> { [   U0A21,    U0A22   ] };  // f,F -> dda, ddha
+      key <AC05> { [   U0A17,    U0A18   ] };  // g,G -> ga, gha
+      key <AC06> { [   U0A39,    U0A4D   ] };  // h,H -> ha, halant
+      key <AC07> { [   U0A1C,    U0A1D, U0A5B   ] };  // j,J -> ja, jha, za
+      key <AC08> { [   U0A15,    U0A16, U0A59   ] };  // k,K -> ka, kha, kha p.b.
+      key <AC09> { [   U0A32, U0A14   ] };  // l,L -> la, aira+kanaura
+      key <AC10> { [   semicolon,   colon ] };
+      key <AC11> { [apostrophe, quotedbl ] };
+
+      // Z row
+      key <AB01> { [   U0A71,	 U0A3C ] };  // z,Z -> addak, nukta
+      key <AB02> { [   U0A02,    U0A70 ] };  // x,X -> bindi, tippi
+      key <AB03> { [   U0A1A,    U0A1B   ] };  // c,C -> ca, cha,
+      key <AB04> { [   U0A35,    U0A03   ] };  // v,V -> va, visarga
+      key <AB05> { [   U0A2C,    U0A2D   ] };  // b,B -> ba, bha
+      key <AB06> { [   U0A28,    U0A23   ] };  // n,N -> na, nna
+      key <AB07> { [   U0A2E,    U0A19, U0A1E  ] };  // m,M -> ma, nga, nya
+      key <AB08> { [   U0965, comma,    less	 ] }; //double danda
+      key <AB09> { [   U0964, period,   greater	 ] }; //danda
+      key <AB10> { [   slash,   question ] };
+
+      include "rupeesign(4)"
+      include "level3(ralt_switch)"
+};
